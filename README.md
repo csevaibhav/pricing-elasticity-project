@@ -33,4 +33,4 @@ A retail client wants to know how much sales change when price changes, and whic
 Python, pandas, numpy, statsmodels, scikit-learn, scipy, Snowflake, Azure Machine Learning.
 
 ## Notes
-Step-by-step notes with interview explanations are kept in a separate document.
+Mapping: Step-by-step notes with explanations are kept in a separate document.
